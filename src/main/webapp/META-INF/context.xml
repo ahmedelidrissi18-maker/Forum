@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Contexte Tomcat : DataSource MySQL pour l'application Forum CDL.
+  À déployer sur Apache Tomcat 10 (ou 11).
+  Adapter username, password et url selon votre environnement MySQL.
+-->
+<Context>
+    <Resource name="jdbc/ForumDB"
+              auth="Container"
+              type="javax.sql.DataSource"
+              driverClassName="com.mysql.cj.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/forum_cdl?useUnicode=true&amp;characterEncoding=UTF-8&amp;serverTimezone=UTC"
+              username="root"
+              password=""
+              maxTotal="20"
+              maxIdle="10"
+              maxWaitMillis="10000"/>
+</Context>
